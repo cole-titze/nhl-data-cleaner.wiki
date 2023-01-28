@@ -5,4 +5,4 @@ The premise of this program is to take data collected by the [Nhl Data Getter](h
 # Architecture Diagram
 ![Screenshot 2023-01-28 151133](https://user-images.githubusercontent.com/95884122/215291258-66af75bf-febf-4479-83d1-ae1faeeeb293.png)
 
-This is the overall execution architecture of the program. Entry initializes the objects and injects the dependencies to business logic. The business logic layer calls to the data access layer to grab the raw data. The business logic then cleans the raw data into the desired features and hands the objects to the data access layer to store them in the database.
+This is the overall execution architecture of the program. Entry initializes the objects and injects the dependencies to business logic. The business logic layer calls to the data access layer to grab the raw data. The business logic then cleans the raw data into the desired features and hands the objects to the data access layer to store them in the database. The entities are the objects shared by the layers.
